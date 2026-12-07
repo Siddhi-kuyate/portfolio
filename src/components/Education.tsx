@@ -4,7 +4,7 @@ import { GraduationCap, Calendar, MapPin } from "lucide-react";
 export function Education() {
   const education = [
     { degree: "Master of Computer Applications (MCA)", institution: "K.K. Wagh Institute of Engineering Education & Research", location: "Nashik", score: null, year: "Pursuing" },
-    { degree: "BBA (Computer Applications)", institution: "K.K. Wagh Arts, Commerce, Science & Computer Science College", location: "Nashik", score: "CGPA: 8.00", year: "Completed" },
+    { degree: "BBA (Computer Applications)", institution: "K.K. Wagh Arts, Commerce & Science College", location: "Nashik", score: null, year: "Completed" },
     { degree: "HSC", institution: "SPPU Board", location: "Maharashtra", score: "78%", year: "Completed" },
   ];
   return (
