@@ -3,7 +3,7 @@ import { Trophy, Star, Target } from "lucide-react";
 
 export function Achievements() {
   return (
-    <section className="py-24 relative">
+    <section id="achievements" className="py-24 relative">
       <div className="container mx-auto px-6 md:px-12">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">Achievements & Leadership</h2>
