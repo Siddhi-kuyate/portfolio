@@ -14,7 +14,6 @@ import { Internship } from "@/components/Internship";
 import { Projects } from "@/components/Projects";
 import { Certifications } from "@/components/Certifications";
 import { Achievements } from "@/components/Achievements";
-import { Languages } from "@/components/Languages";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { ScrollToTop } from "@/components/ScrollToTop";
@@ -34,7 +33,6 @@ function Home() {
         <Projects />
         <Certifications />
         <Achievements />
-        <Languages />
         <Contact />
       </main>
       <Footer />
